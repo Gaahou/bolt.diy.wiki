@@ -67,7 +67,7 @@ These changes will apply to all new commits globally unless overridden by reposi
 
 ---
 
-To fixed the ### remote: Support for password authentication was removed on August 13, 2021.
+To fixed the **remote: Support for password authentication was removed on August 13, 2021.**
 
 ---
 

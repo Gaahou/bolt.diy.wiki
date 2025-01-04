@@ -67,7 +67,7 @@ These changes will apply to all new commits globally unless overridden by reposi
 
 ---
 
-To fixed the **remote: Support for password authentication was removed on August 13, 2021.**
+###To remove the **Git credentials cache from OSX Keychain**
 
 ---
 
@@ -86,4 +86,11 @@ For Mac 🍎
 4-Edit or delete the entry accordingly.
 
 [Share](https://stackoverflow.com/a/68903010)
-[Improve this answer](https://stackoverflow.com/posts/68903010/edit)
+
+---
+
+###To fixed the **remote: Support for password authentication was removed on August 13, 2021.**
+
+---
+
+[Reference](https://dev.to/shafia/support-for-password-authentication-was-removed-please-use-a-personal-access-token-instead-4nbk)

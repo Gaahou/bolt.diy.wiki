@@ -64,3 +64,24 @@ If you prefer to edit the configuration directly:
 ---
 
 These changes will apply to all new commits globally unless overridden by repository-specific settings. Let me know if you need further assistance!
+
+To fixed the remote: Support for password authentication was removed on August 13, 2021.
+
+---
+
+For Windows
+click on window button > credential manager > Windows credentials > Generic credentials
+
+Next, remove or edit the Github keys.
+
+For Mac 🍎
+1-In Finder, search for the Keychain Access app.
+
+2In Keychain Access, search for github.com.
+
+3-Find the "internet password" entry for github.com.
+
+4-Edit or delete the entry accordingly.
+
+[Share](https://stackoverflow.com/a/68903010)
+[Improve this answer](https://stackoverflow.com/posts/68903010/edit)

@@ -69,8 +69,6 @@ These changes will apply to all new commits globally unless overridden by reposi
 
 ### Howto: Remove the **Git credentials cache from OSX Keychain**
 
----
-
 For Windows
 click on window button > credential manager > Windows credentials > Generic credentials
 
@@ -90,7 +88,5 @@ For Mac 🍎
 ---
 
 ### Howto: Fix the **remote: Support for password authentication was removed on August 13, 2021.**
-
----
 
 [Reference](https://dev.to/shafia/support-for-password-authentication-was-removed-please-use-a-personal-access-token-instead-4nbk)

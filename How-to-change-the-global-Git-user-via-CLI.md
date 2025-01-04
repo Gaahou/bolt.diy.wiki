@@ -65,7 +65,9 @@ If you prefer to edit the configuration directly:
 
 These changes will apply to all new commits globally unless overridden by repository-specific settings. Let me know if you need further assistance!
 
-To fixed the remote: Support for password authentication was removed on August 13, 2021.
+---
+
+To fixed the ###remote: Support for password authentication was removed on August 13, 2021.
 
 ---
 
